@@ -1,0 +1,2 @@
+../Src/timer.c:10:6:timer_init_function	4	static
+../Src/timer.c:27:6:timer2_output_compare	4	static

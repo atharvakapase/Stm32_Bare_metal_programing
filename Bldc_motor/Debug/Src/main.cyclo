@@ -1,0 +1,5 @@
+../Src/main.c:3:6:delay	2
+../Src/main.c:7:6:GPIO_Init	1
+../Src/main.c:19:6:ALL_OFF	1
+../Src/main.c:25:6:step	7
+../Src/main.c:64:5:main	1

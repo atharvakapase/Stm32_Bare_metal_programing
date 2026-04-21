@@ -1,0 +1,10 @@
+D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Src/usart.c:37:5:__io_putchar	16	static
+../Src/usart.c:43:6:usart_tx_dma_str6_channel4	24	static
+../Src/usart.c:89:6:usart2_rxtx_init_funct	8	static
+../Src/usart.c:132:6:Usart2_Init_Funct	8	static
+../Src/usart.c:160:6:usart2_rx_initinterrupt_funct	8	static
+../Src/usart.c:205:6:usart_read	4	static
+../Src/usart.c:213:6:usart_write	16	static
+../Src/usart.c:223:13:uart_set_baudrate	24	static
+../Src/usart.c:229:17:compute_uart_bd	16	static

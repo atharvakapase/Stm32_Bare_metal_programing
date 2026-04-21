@@ -1,0 +1,10 @@
+18:30:41 **** Incremental Build of configuration Debug for project 18_projectf ****
+make -j12 all 
+arm-none-eabi-size  18_projectf.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1112	      0	   1568	   2680	    a78	18_projectf.elf
+Finished building: default.size.stdout
+ 
+
+18:30:41 Build Finished. 0 errors, 0 warnings. (took 270ms)
+

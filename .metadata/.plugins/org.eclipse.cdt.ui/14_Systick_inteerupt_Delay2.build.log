@@ -1,0 +1,10 @@
+11:09:43 **** Incremental Build of configuration Debug for project 14_Systick_inteerupt_Delay2 ****
+make -j12 all 
+arm-none-eabi-size  14_Systick_inteerupt_Delay2.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5336	     92	   1900	   7328	   1ca0	14_Systick_inteerupt_Delay2.elf
+Finished building: default.size.stdout
+ 
+
+11:09:43 Build Finished. 0 errors, 0 warnings. (took 309ms)
+

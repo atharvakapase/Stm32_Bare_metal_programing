@@ -1,0 +1,3 @@
+../Src/ADC.c:11:6:pa_1_adc_init	4	static
+../Src/ADC.c:37:6:start_conversion	4	static
+../Src/ADC.c:47:10:adc_read	4	static

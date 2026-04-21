@@ -1,0 +1,10 @@
+08:02:58 **** Incremental Build of configuration Debug for project Bare_Led2_Toggle_Struct_ByMe ****
+make -j12 all 
+arm-none-eabi-size  Bare_Led2_Toggle_Struct_ByMe.elf 
+   text	   data	    bss	    dec	    hex	filename
+    768	      0	   1568	   2336	    920	Bare_Led2_Toggle_Struct_ByMe.elf
+Finished building: default.size.stdout
+ 
+
+08:02:58 Build Finished. 0 errors, 0 warnings. (took 140ms)
+

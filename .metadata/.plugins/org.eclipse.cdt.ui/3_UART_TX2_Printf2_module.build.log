@@ -1,0 +1,10 @@
+23:22:23 **** Incremental Build of configuration Debug for project 3_UART_TX2_Printf2_module ****
+make -j12 all 
+arm-none-eabi-size  3_UART_TX2_Printf2_module.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5200	     92	   1900	   7192	   1c18	3_UART_TX2_Printf2_module.elf
+Finished building: default.size.stdout
+ 
+
+23:22:24 Build Finished. 0 errors, 0 warnings. (took 148ms)
+

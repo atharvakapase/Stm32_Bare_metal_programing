@@ -1,0 +1,5 @@
+D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Src/ADC.c:10:6:pa_1_adc_interruptinit	8	static
+../Src/ADC.c:34:6:pa_1_adc_init	4	static
+../Src/ADC.c:62:6:start_conversion	4	static
+../Src/ADC.c:72:10:adc_read	4	static

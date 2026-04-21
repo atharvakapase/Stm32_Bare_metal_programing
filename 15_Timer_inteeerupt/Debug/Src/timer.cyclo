@@ -1,0 +1,3 @@
+D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Src/timer.c:7:6:timer_init_function	1
+../Src/timer.c:24:6:timer_init_inteerupt	1

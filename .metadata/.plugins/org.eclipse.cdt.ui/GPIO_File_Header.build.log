@@ -1,0 +1,17 @@
+10:12:07 **** Incremental Build of configuration Debug for project GPIO_File_Header ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Device/ST/STM32F4xx/Include" -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "GPIO_File_Header.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\Stm32_Bare_metal_programing\GPIO_File_Header\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="GPIO_File_Header.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: GPIO_File_Header.elf
+ 
+arm-none-eabi-size  GPIO_File_Header.elf 
+arm-none-eabi-objdump -h -S GPIO_File_Header.elf  > "GPIO_File_Header.list"
+   text	   data	    bss	    dec	    hex	filename
+    792	      0	   1568	   2360	    938	GPIO_File_Header.elf
+Finished building: default.size.stdout
+ 
+Finished building: GPIO_File_Header.list
+ 
+
+10:12:08 Build Finished. 0 errors, 0 warnings. (took 602ms)
+

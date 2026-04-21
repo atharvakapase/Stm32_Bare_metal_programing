@@ -1,0 +1,28 @@
+16:54:25 **** Incremental Build of configuration Debug for project FINAL_BLDC ****
+make -j12 all 
+arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32f446retx.d" -MT"Startup/startup_stm32f446retx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Startup/startup_stm32f446retx.o" "../Startup/startup_stm32f446retx.s"
+arm-none-eabi-gcc "../Src/i2c.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include" -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Device/ST/STM32F4xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/i2c.d" -MT"Src/i2c.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/i2c.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include" -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Device/ST/STM32F4xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include" -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Device/ST/STM32F4xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include" -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Device/ST/STM32F4xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc "../Src/usart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Include" -I"D:/Stm32_Bare_metal_programing/Chip_Header/CMSIS/Device/ST/STM32F4xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/usart.d" -MT"Src/usart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/usart.o"
+arm-none-eabi-gcc -o "FINAL_BLDC.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\Stm32_Bare_metal_programing\FINAL_BLDC\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="FINAL_BLDC.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: FINAL_BLDC.elf
+ 
+arm-none-eabi-size  FINAL_BLDC.elf 
+arm-none-eabi-objdump -h -S FINAL_BLDC.elf  > "FINAL_BLDC.list"
+arm-none-eabi-objcopy  -O ihex FINAL_BLDC.elf  "FINAL_BLDC.hex"
+   text	   data	    bss	    dec	    hex	filename
+    840	      0	   1568	   2408	    968	FINAL_BLDC.elf
+arm-none-eabi-objcopy  -O binary FINAL_BLDC.elf  "FINAL_BLDC.bin"
+Finished building: default.size.stdout
+ 
+Finished building: FINAL_BLDC.list
+Finished building: FINAL_BLDC.hex
+ 
+Finished building: FINAL_BLDC.bin
+ 
+ 
+
+16:54:26 Build Finished. 0 errors, 0 warnings. (took 1s.81ms)
+

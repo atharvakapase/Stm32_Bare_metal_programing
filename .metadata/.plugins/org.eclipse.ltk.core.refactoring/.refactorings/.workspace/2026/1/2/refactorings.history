@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;5_ADC_CONVERTION&apos; to &apos;5_ADC_ single_CONVERTION&apos;" description="Rename resource &apos;5_ADC_CONVERTION&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/5_ADC_CONVERTION" name="5_ADC_ single_CONVERTION" stamp="1767879566414" updateReferences="true"/>
+</session>
